@@ -1,9 +1,4 @@
-pandas
-numpy
-matplotlib
-streamlit
-plotly
-duckdb
-dbt-core
-openpyxl
-great-expectations
+pandas>=2.2
+plotly>=5.22
+streamlit>=1.50
+pytest>=8
